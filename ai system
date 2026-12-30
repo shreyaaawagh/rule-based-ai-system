@@ -1,0 +1,8 @@
+temprature = int(input("Enter temprature: "))
+
+if temprature > 35:
+    print("AI suggestion: Drink more water.")
+elif temprature > 20:
+    print("AI Suggestion: Weather is comfortable")
+else:
+   print("AI Suggestion: Wear Warm clothes")
